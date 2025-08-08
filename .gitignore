@@ -1,0 +1,12 @@
+*.o
+*.d
+arrows_express
+# IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+
+# data (uncomment if you don’t want to track runtime outputs)
+# data/
